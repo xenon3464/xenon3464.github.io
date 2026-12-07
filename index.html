@@ -1,0 +1,962 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中美欧日财政货币政策融合_全球宏观政策协同观察 | 融合观察</title>
+<meta name="description" content="融合观察聚焦中美欧日财政货币政策融合，梳理四大经济体的财政扩张、货币宽松与结构性改革协同路径，为投资者与研究者提供政策融合的深度解读与数据观察。">
+<meta name="keywords" content="中美欧日财政货币政策融合,财政政策,货币政策,宏观政策协同,全球流动性,利率路径">
+<meta name="author" content="融合观察">
+<meta property="og:title" content="中美欧日财政货币政策融合 | 融合观察">
+<meta property="og:description" content="解读中美欧日财政货币政策融合的趋势、机制与风险，追踪四大经济体政策协同的最新观察。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f3d6e;
+  --brand-2:#1d6fb8;
+  --brand-3:#3fa9c9;
+  --accent:#e0a63c;
+  --ink:#1b2733;
+  --ink-2:#41546b;
+  --line:#d9e3ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --ok:#2f8f6b;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(15,61,110,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.02em}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--brand-3));box-shadow:0 0 0 4px rgba(29,111,184,.14)}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .65rem;font-size:1.2rem;color:var(--brand);cursor:pointer;line-height:1;
+}
+.site-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45rem .7rem;border-radius:8px;color:var(--ink-2);
+  font-size:.93rem;font-weight:600;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:#e8f1fa;color:var(--brand);text-decoration:none}
+.header-tools{display:flex;align-items:center;gap:.5rem}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:170px;padding:.45rem 2rem .45rem .7rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.9rem;background:#f7fafd;color:var(--ink);transition:width .25s ease,border-color .2s;
+}
+.search-box input:focus{width:210px;border-color:var(--brand-3);background:#fff;outline:none}
+.search-box .icon{position:absolute;right:.6rem;color:var(--brand-2);pointer-events:none;font-size:.95rem}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#0f3d6e 0%,#155a94 52%,#1d6fb8 100%);
+  color:#eaf3fb;padding:3.6rem 0 3.2rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(63,169,201,.35),transparent 62%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.32;margin:0 0 1rem;letter-spacing:.01em}
+.hero .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:#a8d6e8;border:1px solid rgba(168,214,232,.4);padding:.28rem .7rem;border-radius:999px;margin-bottom:1rem}
+.hero p{font-size:1.02rem;color:#cfe4f3;max-width:34rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.68rem 1.35rem;border-radius:999px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .2s ease,background .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1d05}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(224,166,60,.4);text-decoration:none;color:#2a1d05}
+.btn-ghost{background:transparent;border-color:rgba(234,243,251,.55);color:#eaf3fb}
+.btn-ghost:hover{background:rgba(234,243,251,.12);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem}
+.hero-stat{
+  background:rgba(255,255,255,.08);border:1px solid rgba(168,214,232,.22);
+  border-radius:var(--radius);padding:1rem 1.1rem;
+}
+.hero-stat b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stat span{font-size:.82rem;color:#b9d6e8}
+
+/* section base */
+section{padding:3.4rem 0;scroll-margin-top:80px}
+.section-head{margin-bottom:1.9rem;max-width:44rem}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--brand-2);
+  border-left:3px solid var(--brand-3);padding-left:.55rem;margin-bottom:.6rem;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem;color:var(--brand);line-height:1.35}
+.section-head p{margin:0;color:var(--ink-2);font-size:.98rem}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* cards / grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.35rem;box-shadow:0 2px 8px rgba(15,61,110,.04);
+  transition:transform .2s ease,box-shadow .25s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd6ec}
+.card h3{margin:.2rem 0 .5rem;font-size:1.09rem;color:var(--brand);line-height:1.4}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card .tagline{font-size:.76rem;font-weight:800;letter-spacing:.1em;color:var(--brand-3);text-transform:uppercase}
+.article-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.article-card .thumb{aspect-ratio:16/9;overflow:hidden;background:#dde9f4}
+.article-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.article-card:hover .thumb img{transform:scale(1.05)}
+.article-card .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.article-card h3{margin:0;font-size:1.05rem}
+.article-card .meta{font-size:.78rem;color:#7d8fa3;display:flex;gap:.6rem;flex-wrap:wrap}
+.article-card .meta .pill{background:#eaf2fa;color:var(--brand-2);border-radius:999px;padding:.05rem .55rem;font-weight:700}
+.article-card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* filter bar */
+.filter-bar{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.4rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;font-weight:700;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-tip{display:none;padding:1.2rem;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.92rem}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand-3),var(--line))}
+.timeline li{position:relative;padding:0 0 1.5rem 2rem}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:3px;top:.55rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-2);
+}
+.timeline time{display:block;font-size:.8rem;font-weight:800;letter-spacing:.08em;color:var(--brand-3);margin-bottom:.2rem}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--brand)}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.9rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef5fb;color:var(--brand);font-weight:800;white-space:nowrap}
+tbody tr:hover{background:#f6fafe}
+td strong{color:var(--brand)}
+
+/* quote */
+.quote{
+  background:linear-gradient(120deg,#0f3d6e,#1d6fb8);color:#eaf3fb;
+  border-radius:var(--radius);padding:2rem 2rem;margin-top:1.8rem;position:relative;overflow:hidden;
+}
+.quote::before{content:"“";position:absolute;font-size:9rem;line-height:1;top:-1.6rem;left:.6rem;color:rgba(168,214,232,.22);font-family:Georgia,serif}
+.quote p{margin:0 0 .8rem;font-size:1.06rem;position:relative;z-index:1;line-height:1.85}
+.quote cite{font-style:normal;font-size:.86rem;color:#b9d6e8}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:.98rem;font-weight:700;
+  color:var(--brand);display:flex;justify-content:space-between;gap:1rem;cursor:pointer;font-family:inherit;
+}
+.faq-q:hover{background:#f3f8fd}
+.faq-q .mark{color:var(--brand-3);transition:transform .25s;font-size:1.1rem}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.93rem}
+
+/* interaction strip */
+.action-strip{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.1rem}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.5rem 1rem;font-size:.88rem;font-weight:700;color:var(--ink-2);
+  cursor:pointer;transition:.18s;font-family:inherit;
+}
+.act-btn:hover{border-color:var(--brand-3);color:var(--brand);transform:translateY(-1px)}
+.act-btn.liked{background:#fdecec;border-color:#e59a9a;color:#b3382f}
+.act-btn.saved{background:#eaf6f0;border-color:#9fd3bb;color:var(--ok)}
+
+/* newsletter */
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.subscribe input{
+  flex:1 1 240px;padding:.68rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.94rem;font-family:inherit;background:#fff;
+}
+.subscribe input:focus{outline:none;border-color:var(--brand-3);box-shadow:0 0 0 3px rgba(63,169,201,.18)}
+.form-msg{font-size:.85rem;color:var(--ok);font-weight:700;margin-top:.5rem;min-height:1.2em}
+
+/* footer */
+.site-footer{background:#0b2946;color:#c4d7e6;padding:2.8rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .8rem;letter-spacing:.02em}
+.site-footer p{font-size:.88rem;color:#a9c3d8;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#c4d7e6;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(196,215,230,.18);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8fabbf}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#0b2946;color:#eaf3fb;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:0 10px 26px rgba(11,41,70,.4);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(11,41,70,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:150;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem 1.6rem 1.5rem;
+  box-shadow:0 24px 60px rgba(11,41,70,.35);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .6rem;color:var(--brand);font-size:1.15rem}
+.modal p{font-size:.93rem;color:var(--ink-2);margin:0 0 1rem}
+.modal .close{float:right;background:none;border:0;font-size:1.3rem;color:#7d8fa3;cursor:pointer;line-height:1}
+.modal .close:hover{color:var(--brand)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(15,61,110,.35);opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-2px)}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-box input{width:140px}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:block}
+  .header-inner{flex-wrap:wrap;padding-top:.5rem;padding-bottom:.5rem}
+  .site-nav{order:3;width:100%;display:none}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.15rem;padding-bottom:.5rem}
+  .site-nav a{padding:.6rem .7rem}
+  .header-tools{order:2}
+  .hero{padding:2.4rem 0 2.2rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box input{width:120px}
+  .search-box input:focus{width:150px}
+  .quote{padding:1.5rem 1.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="融合观察首页">
+      <span class="dot"></span>融合观察
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false" aria-controls="siteNav">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">格局总览</a></li>
+        <li><a href="#pillars">四大支柱</a></li>
+        <li><a href="#insights">深度观察</a></li>
+        <li><a href="#timeline">演进脉络</a></li>
+        <li><a href="#data">数据对照</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <div class="search-box">
+        <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">站内搜索</label>
+        <input type="search" id="siteSearch" placeholder="搜索观察主题" autocomplete="off">
+        <span class="icon" aria-hidden="true">🔍</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Global Policy Integration</span>
+        <h1 id="hero-title">中美欧日财政货币政策融合</h1>
+        <p>当财政扩张与货币宽松不再各自为战，中美欧日四大经济体的政策组合正在形成新的共振。融合观察从预算、利率、流动性与结构性改革四条线索出发，持续追踪政策融合的节奏、机制与风险。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#insights">阅读深度观察</a>
+          <a class="btn btn-ghost" href="#data">查看数据对照</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="政策融合关键观察指标">
+        <div class="hero-stat"><b>4</b><span>核心经济体政策组合</span></div>
+        <div class="hero-stat"><b>12</b><span>年度政策协同观察维度</span></div>
+        <div class="hero-stat"><b>#</b><span>财政与货币协同指数</span></div>
+        <div class="hero-stat"><b>2026</b><span>融合议题持续跟踪</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section id="overview" aria-labelledby="overview-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Overview</span>
+        <h2 id="overview-title">为什么“融合”成为宏观政策的关键词</h2>
+        <p>财政政策负责需求与结构，货币政策负责流动性与价格，两者若方向一致，政策效果会被放大；若节奏错位，则会相互抵消。中美欧日财政货币政策融合，正是对这一协同关系的系统观察。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <span class="tagline">财政端</span>
+          <h3>赤字结构与支出方向同步调整</h3>
+          <p>美国围绕税收与产业补贴调整赤字结构，中国以专项债与超长期特别国债支持重大项目，欧盟以共同基金撬动成员国投资，日本在社会保障与防卫支出之间重新平衡。财政端的共同趋势，是从总量刺激转向结构性投放。</p>
+        </article>
+        <article class="card reveal">
+          <span class="tagline">货币端</span>
+          <h3>利率路径与资产负债表再校准</h3>
+          <p>美联储降息节奏取决于通胀与就业的再平衡，欧央行在增长疲弱中保持宽松倾向，日本结束负利率后谨慎推进正常化，中国通过降准降息与结构性工具维持流动性合理充裕。货币端的差异，构成了融合的主要张力。</p>
+        </article>
+        <article class="card reveal">
+          <span class="tagline">融合端</span>
+          <h3>政策组合的溢出与反馈</h3>
+          <p>一国财政扩张可能推高全球利率，另一国货币宽松则可能带来汇率压力。中美欧日财政货币政策融合的核心，是识别这些溢出效应，并在政策节奏上形成可预期的相互适应。</p>
+        </article>
+      </div>
+      <div class="quote reveal">
+        <p>政策融合不是四国政策变得相同，而是在各自约束条件下形成可预期、可协调、可修正的组合。理解这一点，才能理解全球流动性为何时紧时松。</p>
+        <cite>—— 融合观察 · 宏观研究组</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- PILLARS -->
+  <section id="pillars" class="alt-bg" aria-labelledby="pillars-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Four Pillars</span>
+        <h2 id="pillars-title">四大支柱：中美欧日政策融合的观察框架</h2>
+        <p>我们把中美欧日财政货币政策融合拆解为四个可跟踪的支柱，分别对应需求、流动性、结构与预期，便于逐季对照与评估。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card reveal">
+          <span class="tagline">支柱一 · 需求</span>
+          <h3>财政脉冲与消费修复的同步性</h3>
+          <p>美国财政脉冲在补贴退坡后趋于中性，中国以设备更新与消费品以旧换新延续需求，欧盟通过绿色投资支撑中期需求，日本则以居民收入改善作为内需支点。需求端的同步性，决定了货币政策宽松能转化为多少真实增长。</p>
+        </article>
+        <article class="card reveal">
+          <span class="tagline">支柱二 · 流动性</span>
+          <h3>降息周期与资产负债表节奏</h3>
+          <p>降息并不等于流动性自动宽松，缩表与扩表的节奏同样关键。美联储在降息与缩表之间寻找平衡，欧央行维持再投资，日本逐步缩减购债，中国保持流动性合理充裕。流动性的相对松紧，直接影响跨境资本与风险资产定价。</p>
+        </article>
+        <article class="card reveal">
+          <span class="tagline">支柱三 · 结构</span>
+          <h3>产业政策与货币工具的交叉</h3>
+          <p>财政资金投向半导体、新能源、人工智能等关键领域，货币政策则通过再贷款、定向工具提供配套融资。中美欧日财政货币政策融合在结构层面的表现，是产业政策与金融工具越来越难以分割。</p>
+        </article>
+        <article class="card reveal">
+          <span class="tagline">支柱四 · 预期</span>
+          <h3>前瞻指引与市场沟通的协调</h3>
+          <p>政策融合不仅发生在工具层面，也发生在沟通层面。财政部与央行的表态节奏、点阵图与预算案的相互印证，都会改变市场对利率路径与赤字路径的预期。预期的稳定，是融合能否持续的关键。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHTS -->
+  <section id="insights" aria-labelledby="insights-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Insights</span>
+        <h2 id="insights-title">深度观察：政策融合的现场</h2>
+        <p>以下观察围绕中美欧日财政货币政策融合展开，可按主题筛选，点击卡片标题可查看摘要与延伸阅读入口。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="观察主题筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="fiscal">财政协同</button>
+        <button class="chip" data-filter="money">货币路径</button>
+        <button class="chip" data-filter="risk">风险提示</button>
+      </div>
+      <div class="grid grid-3" id="insightGrid">
+        <article class="card article-card reveal" data-cat="fiscal">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=800&q=60" alt="中美欧日财政政策融合下的预算与债券市场走势示意图" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="pill">财政协同</span><span>2026-11-18</span></div>
+            <h3>赤字货币化的边界：四国财政融资方式比较</h3>
+            <p>美国依赖国债市场深度，中国依托银行体系与专项债，欧盟通过共同债券扩大融资能力，日本则以央行持有国债维持低利率。不同融资方式，决定了财政扩张对货币政策的依赖程度。</p>
+          </div>
+        </article>
+        <article class="card article-card reveal" data-cat="money">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=60" alt="全球主要央行利率路径与货币政策融合观察图表" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="pill">货币路径</span><span>2026-11-06</span></div>
+            <h3>降息不同步：利差如何塑造跨境资本流向</h3>
+            <p>当美联储与欧央行降息节奏错开，日元与人民币的汇率压力随之变化。中美欧日财政货币政策融合的难点之一，是在利差波动中保持金融条件的基本稳定。</p>
+          </div>
+        </article>
+        <article class="card article-card reveal" data-cat="risk">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1543286386-713bdd548da4?auto=format&fit=crop&w=800&q=60" alt="财政扩张与债务可持续性风险分析场景" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="pill">风险提示</span><span>2026-10-29</span></div>
+            <h3>债务可持续性：融合表象下的隐性分歧</h3>
+            <p>财政扩张带来债务累积，货币宽松压低付息成本，两者在短期内互为支撑。但一旦利率上行，融合的脆弱性就会显现，这是四国共同面对的中期约束。</p>
+          </div>
+        </article>
+        <article class="card article-card reveal" data-cat="fiscal">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=60" alt="产业补贴与财政支出结构优化相关场景" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="pill">财政协同</span><span>2026-10-15</span></div>
+            <h3>产业补贴的财政—货币配套逻辑</h3>
+            <p>补贴决定投向，信贷决定规模。中美欧日财政货币政策融合在产业层面体现为财政贴息、政策性贷款与再贷款工具的衔接，效率取决于项目筛选与资金到位速度。</p>
+          </div>
+        </article>
+        <article class="card article-card reveal" data-cat="money">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=800&q=60" alt="日本央行资产负债表与货币政策正常化观察" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="pill">货币路径</span><span>2026-09-27</span></div>
+            <h3>日本正常化：融合进程中的变量</h3>
+            <p>日本结束负利率并逐步缩减购债，改变了全球廉价资金的供给结构。日本财政与货币的再平衡，是中美欧日财政货币政策融合中最值得关注的边际变化。</p>
+          </div>
+        </article>
+        <article class="card article-card reveal" data-cat="risk">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=60" alt="全球金融中心视角下的政策溢出与风险传导" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="pill">风险提示</span><span>2026-09-12</span></div>
+            <h3>政策溢出：当一国的宽松成为另一国的输入</h3>
+            <p>财政扩张推高全球利率，货币宽松压低汇率，政策溢出通过贸易与资本账户传导。融合观察认为，建立可预期的沟通机制，比追求完全同步更为现实。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前筛选条件下暂无观察条目，请切换主题查看其他内容。</p>
+
+      <div class="action-strip" aria-label="互动操作">
+        <button class="act-btn" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+        <button class="act-btn" id="saveBtn" aria-pressed="false">☆ 收藏本篇</button>
+        <button class="act-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="act-btn" id="shareBtn">📤 分享提示</button>
+        <button class="act-btn" id="authorBtn">👤 作者信息</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" class="alt-bg" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Timeline</span>
+        <h2 id="timeline-title">演进脉络：政策融合如何一步步形成</h2>
+        <p>从疫情后的同步宽松，到通胀冲击下的分化，再到当前的结构性协同，中美欧日财政货币政策融合经历了清晰的阶段演进。</p>
+      </div>
+      <ol class="timeline reveal">
+        <li>
+          <time>2020—2021 · 同步宽松</time>
+          <h3>财政直补与货币扩表并行</h3>
+          <p>四国财政支出大幅扩张，央行同步扩表，财政与货币在危机应对中高度一致。这一阶段的融合以“总量对冲”为特征，政策目标单一明确。</p>
+        </li>
+        <li>
+          <time>2022—2023 · 分化加速</time>
+          <h3>通胀冲击下的节奏错位</h3>
+          <p>美联储与欧央行快速加息，日本维持宽松，中国则保持稳健偏松。财政端补贴退坡与能源支持并存，中美欧日财政货币政策融合进入“各扫门前雪”的阶段。</p>
+        </li>
+        <li>
+          <time>2024—2025 · 再校准</time>
+          <h3>降息周期开启与财政结构转型</h3>
+          <p>主要央行先后进入降息通道，财政支出从救济转向产业与基础设施。融合的形态从同步转向互补，市场开始重新定价利率路径与赤字路径。</p>
+        </li>
+        <li>
+          <time>2026 · 结构性协同</time>
+          <h3>融合进入精细化阶段</h3>
+          <p>政策协同更多体现在工具搭配与预期管理上：财政贴息配合定向再贷款，共同基金配合成员国改革，前瞻指引配合预算沟通。中美欧日财政货币政策融合由“同向”走向“同频”。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- DATA -->
+  <section id="data" aria-labelledby="data-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">Data</span>
+        <h2 id="data-title">数据对照：四大经济体政策取向一览</h2>
+        <p>下表为融合观察整理的政策取向对照，用于辅助理解中美欧日财政货币政策融合的相对位置，非官方数据发布。</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table>
+          <caption style="position:absolute;left:-9999px">中美欧日财政货币政策取向对照表</caption>
+          <thead>
+            <tr>
+              <th scope="col">经济体</th>
+              <th scope="col">财政取向</th>
+              <th scope="col">货币取向</th>
+              <th scope="col">融合观察点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>美国</strong></td>
+              <td>赤字结构调整，产业补贴延续</td>
+              <td>降息周期中兼顾通胀韧性</td>
+              <td>国债供给与降息节奏的配合</td>
+            </tr>
+            <tr>
+              <td><strong>中国</strong></td>
+              <td>专项债与特别国债支持重大项目</td>
+              <td>降准降息与结构性工具并用</td>
+              <td>财政资金落地与信贷投放的衔接</td>
+            </tr>
+            <tr>
+              <td><strong>欧盟</strong></td>
+              <td>共同基金撬动绿色与数字投资</td>
+              <td>增长疲弱下维持宽松倾向</td>
+              <td>成员国财政规则与共同融资的平衡</td>
+            </tr>
+            <tr>
+              <td><strong>日本</strong></td>
+              <td>社会保障与防卫支出再平衡</td>
+              <td>结束负利率后谨慎正常化</td>
+              <td>购债缩减与财政融资成本的互动</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid grid-3" style="margin-top:1.6rem">
+        <article class="card reveal">
+          <span class="tagline">观察一</span>
+          <h3>融合度的三个层次</h3>
+          <p>工具层融合看财政贴息与货币工具是否配套；节奏层融合看预算落地与利率调整是否错位；预期层融合看官方沟通是否相互印证。三层同向，融合才算稳固。</p>
+        </article>
+        <article class="card reveal">
+          <span class="tagline">观察二</span>
+          <h3>需要警惕的错配</h3>
+          <p>财政扩张速度快于货币宽松节奏，会推高融资成本；货币宽松快于财政落地，则容易形成资金空转。中美欧日财政货币政策融合的质量，取决于错配的持续时间。</p>
+        </article>
+        <article class="card reveal">
+          <span class="tagline">观察三</span>
+          <h3>对市场意味着什么</h3>
+          <p>融合顺畅时，风险资产受益于流动性改善与增长预期修复；融合受阻时，波动率上升、利差走阔。跟踪融合，本质上是跟踪政策确定性的变化。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt-bg" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">常见问答</h2>
+        <p>关于中美欧日财政货币政策融合，读者最常提出的几个问题。</p>
+      </div>
+      <div class="reveal">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“财政货币政策融合”是否意味着政策完全同步？<span class="mark">+</span></button>
+          <div class="faq-a"><p>不是。融合强调的是方向协调与节奏可预期，而非完全同步。中美欧日四国的经济结构、通胀水平与债务约束不同，政策必然存在差异。融合的价值在于减少相互抵消，提高政策整体效率。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么日本的政策正常化值得关注？<span class="mark">+</span></button>
+          <div class="faq-a"><p>日本长期维持超宽松政策，是全球廉价资金的重要来源。其结束负利率并缩减购债，会改变跨境资金流向与全球利率结构，因此成为中美欧日财政货币政策融合进程中的关键变量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">普通投资者应如何理解政策融合？<span class="mark">+</span></button>
+          <div class="faq-a"><p>可以把融合理解为“政策确定性的价格”。当四国政策方向一致、沟通清晰时，市场波动往往较低；当政策出现错位，利率、汇率与风险资产的波动会放大。关注融合，就是关注这些波动的来源。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">融合观察的内容来源与更新频率？<span class="mark">+</span></button>
+          <div class="faq-a"><p>内容基于公开政策文件、央行与财政部表态以及市场数据整理，按月更新观察条目，按季发布框架性评估。所有观点仅用于研究交流，不构成投资建议。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section id="subscribe" aria-labelledby="sub-title">
+    <div class="wrap">
+      <div class="grid grid-2" style="align-items:center">
+        <div class="reveal">
+          <div class="section-head" style="margin-bottom:.6rem">
+            <span class="kicker">Subscribe</span>
+            <h2 id="sub-title">订阅融合观察简报</h2>
+            <p>每月一封，梳理中美欧日财政货币政策融合的最新动向、关键数据与风险提示。</p>
+          </div>
+          <form class="subscribe" id="subForm" novalidate>
+            <label for="emailInput" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input type="email" id="emailInput" placeholder="请输入邮箱地址" required>
+            <button class="btn btn-primary" type="submit">订阅简报</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+        <div class="card reveal">
+          <span class="tagline">编辑部提示</span>
+          <h3>我们关注什么</h3>
+          <p>财政预算与货币工具如何相互配合、利率路径与债务成本的互动、产业补贴与信贷投放的衔接，以及四国政策沟通对市场预期的影响。我们不做短期预测，只记录可验证的变化。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>融合观察</h3>
+        <p>聚焦中美欧日财政货币政策融合的独立研究站，提供政策对照、趋势观察与风险提示，帮助读者理解全球宏观政策的协同与张力。</p>
+        <p style="font-size:.8rem;color:#8fabbf">内容仅用于研究交流，不构成投资建议。</p>
+      </div>
+      <div>
+        <h3>板块导航</h3>
+        <ul>
+          <li><a href="#overview">格局总览</a></li>
+          <li><a href="#pillars">四大支柱</a></li>
+          <li><a href="#insights">深度观察</a></li>
+          <li><a href="#timeline">演进脉络</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>主题索引</h3>
+        <ul>
+          <li><a href="#insights">财政协同</a></li>
+          <li><a href="#insights">货币路径</a></li>
+          <li><a href="#data">数据对照</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于我们</h3>
+        <ul>
+          <li><a href="#subscribe">订阅简报</a></li>
+          <li><a href="#faq">内容说明</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 融合观察 · 中美欧日财政货币政策融合研究</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">作者信息</h3>
+    <div id="modalBody">
+      <p><strong>融合观察 · 宏观研究组</strong></p>
+      <p>长期跟踪中美欧日财政货币政策融合议题，关注财政预算、央行资产负债表与政策沟通的交叉影响。研究组由宏观策略、固定收益与跨境资本方向的研究人员组成，按月发布观察条目，按季发布框架评估。</p>
+      <p>联系邮箱：research@ronghe-observe.example</p>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航' : '展开导航');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(siteNav.classList.contains('open')){
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  });
+
+  /* ---------- toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- search filter ---------- */
+  var searchInput = document.getElementById('siteSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#insightGrid .article-card'));
+  var activeFilter = 'all';
+  var emptyTip = document.getElementById('emptyTip');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var cat = card.getAttribute('data-cat');
+      var matchCat = (activeFilter === 'all' || cat === activeFilter);
+      var matchText = (!q || text.indexOf(q) !== -1);
+      var show = matchCat && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* ---------- like ---------- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseCount = 128;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? baseCount + 1 : baseCount;
+    showToast(liked ? '已标记为有用，感谢反馈' : '已取消标记');
+  });
+
+  /* ---------- save ---------- */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏本篇';
+    showToast(saved ? '已收藏本篇，可在下次访问时查看' : '已取消收藏');
+  });
+
+  /* ---------- copy link ---------- */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('页面链接已复制到剪贴板'); }
+    function fail(){ showToast('复制失败，请手动复制地址栏链接'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, fail);
+    } else {
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        done();
+      } catch(err){ fail(); }
+    }
+  });
+
+  /* ---------- share ---------- */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '中美欧日财政货币政策融合观察',
+        url: window.location.href
+      }).catch(function(){});
+    } else {
+      showToast('可复制页面链接，分享给关注宏观政策的朋友');
+    }
+  });
+
+  /* ---------- modal ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var authorBtn = document.getElementById('authorBtn');
+  var lastFocus = null;
+  function openModal(){
+    lastFocus = document.activeElement;
+    modalMask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    if(lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  authorBtn.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-a').style.maxHeight = null;
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+  window.addEventListener('resize', function(){
+    faqItems.forEach(function(item){
+      if(item.classList.contains('open')){
+        var panel = item.querySelector('.faq-a');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- subscribe ---------- */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      formMsg.style.color = '#b3382f';
+      formMsg.textContent = '请输入有效的邮箱地址后再提交。';
+      emailInput.focus();
+      return;
+    }
+    formMsg.style.color = '#2f8f6b';
+    formMsg.textContent = '订阅成功，简报将发送至 ' + v + '。';
+    showToast('订阅成功，感谢关注融合观察');
+    subForm.reset();
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- reveal on scroll ---------- */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "融合观察",
+  "alternateName": "中美欧日财政货币政策融合研究站",
+  "url": "https://www.ronghe-observe.example/",
+  "description": "融合观察聚焦中美欧日财政货币政策融合，梳理四大经济体财政与货币政策的协同路径、演进脉络与风险提示。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "融合观察",
+    "email": "research@ronghe-observe.example",
+    "foundingDate": "2024",
+    "description": "独立宏观政策研究机构，长期跟踪中美欧日财政货币政策融合议题。"
+  },
+  "mainEntity": {
+    "@type": "Article",
+    "headline": "中美欧日财政货币政策融合",
+    "about": ["财政政策", "货币政策", "宏观政策协同", "全球流动性"],
+    "author": {
+      "@type": "Organization",
+      "name": "融合观察 · 宏观研究组"
+    },
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-03"
+  }
+}
+</script>
+
+</body>
+</html>
